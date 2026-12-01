@@ -11,7 +11,7 @@
 >   - **캐시:** 이 머신(Xeon E5-2686 v4, gcc 13.3)에서 메모리 지연과 §3.3의 루프를 직접 쟀다.
 >   - **C++:** `shared_ptr` 순환과 긴 리스트 해제를 실제로 컴파일해 돌렸다.
 >   - **원문:** GCC `ira.cc`, LLVM `TargetPassConfig.cpp`와 `RegAllocGreedy.cpp`, Boehm GC 문서를 내려받아 읽었다.
-> - 이 노트와 앞의 11_02 노트들을 묶은 애니메이션 두 개는 컴파일러 애니메이션 폴더에 있다. [`middleend-flow.html`](../../动画/韩文/middleend-flow.html)은 중간 코드와 최적화, [`backend-flow.html`](../../动画/韩文/backend-flow.html)은 실행 환경, 코드 생성, 레지스터 할당, 메모리 관리를 다룬다. 프런트엔드 편 [프런트엔드 애니메이션](../../动画/中文/frontend-flow.html)과 같은 방식으로 → 키가 한 단계씩 진행한다.
+> - 이 노트와 앞의 11_02 노트들을 묶은 애니메이션 두 개는 컴파일러 애니메이션 폴더에 있다. [`middleend-flow.html`](middleend-flow.html)은 중간 코드와 최적화, [`backend-flow.html`](backend-flow.html)은 실행 환경, 코드 생성, 레지스터 할당, 메모리 관리를 다룬다. 프런트엔드 편 [프런트엔드 애니메이션](16.AI编译器/16.0%20动画/中文/frontend-flow.html)과 같은 방식으로 → 키가 한 단계씩 진행한다.
 
 ## 1. 레지스터 할당(Register Allocation)
 
@@ -512,4 +512,4 @@ struct Node {
 - J. F. Bartlett, "Compacting garbage collection with ambiguous roots", DEC WRL Research Report 88/2, 1988
 - Boehm GC 문서 `docs/gcdescr.md`, `docs/gcinterface.md` (github.com/ivmai/bdwgc)
 - Richard Jones, Antony Hosking, Eliot Moss, *The Garbage Collection Handbook* (2판, 2023)
-- 앞 노트 [`11_02_optimization.md`](16.AI编译器/11_02_optimization.md): 이 노트가 쓰는 생존성 분석
+- 앞 노트 [`11_02_optimization.md`](16.AI编译器/学习日记/韩文/11_02_optimization.md): 이 노트가 쓰는 생존성 분석
